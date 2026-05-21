@@ -1,0 +1,122 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/white">
+
+    <LinearLayout
+        android:id="@+id/customAppBar"
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:gravity="center_vertical"
+        android:paddingStart="24dp"
+        android:paddingEnd="24dp"
+        android:background="@color/white"
+        android:elevation="4dp">
+
+        <TextView
+            android:id="@+id/tvAppTitle"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:text="Selamat Datang"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:singleLine="true"
+            android:ellipsize="end" />
+
+        <ImageButton
+            android:id="@+id/btnLogout"
+            android:layout_width="42dp"
+            android:layout_height="42dp"
+            android:background="@drawable/bg_logout_button"
+            android:padding="10dp"
+            android:src="@drawable/ic_logout"
+            android:contentDescription="Logout" />
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="24dp">
+
+            <EditText
+                android:id="@+id/etNim"
+                style="@style/CustomTextField"
+                android:hint="NIM"
+                android:inputType="number" />
+
+            <EditText
+                android:id="@+id/etNama"
+                style="@style/CustomTextField"
+                android:hint="Nama Lengkap"
+                android:layout_marginTop="12dp" />
+
+            <EditText
+                android:id="@+id/etProdi"
+                style="@style/CustomTextField"
+                android:hint="Program Studi"
+                android:layout_marginTop="12dp" />
+
+            <EditText
+                android:id="@+id/etKelas"
+                style="@style/CustomTextField"
+                android:hint="Kelas"
+                android:layout_marginTop="12dp" />
+
+            <EditText
+                android:id="@+id/etAlamat"
+                style="@style/CustomTextField"
+                android:hint="Alamat"
+                android:layout_marginTop="12dp" />
+
+            <EditText
+                android:id="@+id/etEmail"
+                style="@style/CustomTextField"
+                android:hint="E-Mail"
+                android:inputType="textEmailAddress"
+                android:layout_marginTop="12dp" />
+
+            <Button
+                android:id="@+id/btnTambahData"
+                style="@style/CustomPrimaryButton"
+                android:text="Tambah Data"
+                android:layout_marginTop="24dp"
+                app:backgroundTint="@null" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Data Mahasiswa"
+                android:textSize="18sp"
+                android:textStyle="bold"
+                android:textColor="@color/black"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="12dp" />
+
+            <LinearLayout
+                android:id="@+id/studentContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:clipToPadding="false"
+                android:paddingBottom="24dp" />
+
+        </LinearLayout>
+
+    </ScrollView>
+
+</LinearLayout>
